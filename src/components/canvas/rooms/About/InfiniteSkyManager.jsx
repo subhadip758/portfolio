@@ -419,10 +419,10 @@ const AWARDS_DATA = {
         layout: 'certificate_grid',
         title: 'Scholarships & Honors',
         items: [
-            { label: 'ICC Best Innovative Idea Award', date: 'Indian Chamber of Commerce', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'Reliance Foundation Scholarship', date: 'Ongoing', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'National Merit Cum Means Scholarship', date: '2019 - 2022', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'Telegraph & Infosys Scholarships', date: '2021 - 2022', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
+            { label: 'ICC Best Innovative Idea Award', date: 'Indian Chamber of Commerce', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'Reliance Foundation Scholarship', date: 'Ongoing', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'National Merit Cum Means Scholarship', date: '2019 - 2022', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'Telegraph & Infosys Scholarships', date: '2021 - 2022', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
         ],
         platformConfig: {
             label: 'HONOR',
@@ -435,10 +435,10 @@ const AWARDS_DATA = {
         layout: 'certificate_grid',
         title: 'Certifications & Development',
         items: [
-            { label: 'TATA: Data Visualization & Insights', date: 'Certification', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'Infosys: Generative AI for All', date: 'Certification', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'Google AI Essentials', date: 'Certification', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'Live Masterclass on Microsoft Copilot', date: 'Masterclass', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' }
+            { label: 'TATA: Data Visualization & Insights', date: 'Certification', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'Infosys: Generative AI for All', date: 'Certification', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'Google AI Essentials', date: 'Certification', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'Live Masterclass on Microsoft Copilot', date: 'Masterclass', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' }
         ],
         platformConfig: {
             label: 'AWARD',
@@ -451,10 +451,10 @@ const AWARDS_DATA = {
         layout: 'certificate_grid',
         title: 'Leadership & Achievements',
         items: [
-            { label: 'Yuva Sangam Phase VII (WB Delegation)', date: 'Uttarakhand Exchange', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'IAENG Member', date: 'Int. Assoc. of Engineers', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: '2x Governor\'s Silver Medalist (Essay)', date: 'RKMV Purulia', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'International English Olympiad Rank 444', date: 'Global Rank', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' }
+            { label: 'Yuva Sangam Phase VII (WB Delegation)', date: 'Uttarakhand Exchange', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'IAENG Member', date: 'Int. Assoc. of Engineers', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: '2x Governor\'s Silver Medalist (Essay)', date: 'RKMV Purulia', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'International English Olympiad Rank 444', date: 'Global Rank', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' }
         ],
         platformConfig: {
             label: 'AWARD',
@@ -467,8 +467,8 @@ const AWARDS_DATA = {
         layout: 'certificate_grid',
         title: 'Training & Service',
         items: [
-            { label: 'Innovation Ambassador Training Program', date: 'MoE Innovation Cell & AICTE', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
-            { label: 'NCC \'A\' Certificate & NSS Member', date: 'Community & Service', image: '/textures/about/FEATURED.webp', url: 'https://linkedin.com/in/subhadippalx' },
+            { label: 'Innovation Ambassador Training Program', date: 'MoE Innovation Cell & AICTE', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
+            { label: 'NCC \'A\' Certificate & NSS Member', date: 'Community & Service', image: '/textures/about/FEATURED.webp', url: 'https://www.linkedin.com/in/subhadip-pal-1881b1315' },
             { label: 'B.Tech CSE (AI & ML) - CGPA 9.59/10', date: 'Brainware University', image: '/textures/about/FEATURED.webp', url: 'https://subhadip-portfolio-zeta.vercel.app/' }
         ],
         platformConfig: {
