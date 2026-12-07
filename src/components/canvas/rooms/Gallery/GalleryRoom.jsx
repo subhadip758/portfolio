@@ -71,6 +71,69 @@ const FALLBACK_PROJECTS = [
         description: 'Interactive 3D WebGL Developer Portfolio showcasing AI/ML, full-stack, and geospatial engineering projects.',
         techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
     },
+    {
+        id: 'secureid',
+        title: 'SECUREID',
+        front: '/textures/gallery/monetuneprzod.webp',
+        painted: '/textures/gallery/monetuneprzod_painted.webp',
+        url: 'https://github.com/subhadip758/SecureID',
+        description: 'Privacy-preserving identity verification platform built with TypeScript.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/tailwindlogo.webp', '/textures/gallery/jslogo.webp']
+    },
+    {
+        id: 'citygpt',
+        title: 'CITYGPT',
+        front: '/textures/gallery/timberkittyprzod.webp',
+        painted: '/textures/gallery/timberkittyprzod_painted.webp',
+        url: 'https://github.com/subhadip758/CityGPT',
+        description: 'CityGPT — Let Your City Speak, Feel, and Tell Its Story. AI-powered urban intelligence built with Python.',
+        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
+    },
+    {
+        id: 'mindtrace',
+        title: 'MINDTRACE',
+        front: '/textures/gallery/youngmultiprzod.webp',
+        painted: '/textures/gallery/youngmultiprzod_painted.webp',
+        url: 'https://github.com/subhadip758/mindtrace',
+        description: 'AI & Machine Learning system built with Python.',
+        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
+    },
+    {
+        id: 'truthtrace',
+        title: 'TRUTHTRACE',
+        front: '/textures/gallery/bioprzod.webp',
+        painted: '/textures/gallery/bioprzod_painted.webp',
+        url: 'https://github.com/subhadip758/truthtrace',
+        description: 'Verification & fact-tracing web application built with TypeScript.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/tailwindlogo.webp', '/textures/gallery/jslogo.webp']
+    },
+    {
+        id: 'campus-food-waste',
+        title: 'CAMPUS FOOD WASTE OPTIMIZER',
+        front: '/textures/gallery/monetuneprzod.webp',
+        painted: '/textures/gallery/monetuneprzod_painted.webp',
+        url: 'https://github.com/subhadip758/Campus-Food-Waste-Optimizer',
+        description: 'Smart campus food waste reduction & optimization platform built with TypeScript.',
+        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/tailwindlogo.webp', '/textures/gallery/jslogo.webp']
+    },
+    {
+        id: 'circulometrix-ai',
+        title: 'CIRCULOMETRIX AI',
+        front: '/textures/gallery/timberkittyprzod.webp',
+        painted: '/textures/gallery/timberkittyprzod_painted.webp',
+        url: 'https://github.com/subhadip758/CirculoMetrix-AI',
+        description: 'AI-driven circular economy & metrics intelligence platform built with Python.',
+        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
+    },
+    {
+        id: 'phishing-detector',
+        title: 'PHISHING EMAIL DETECTOR',
+        front: '/textures/gallery/youngmultiprzod.webp',
+        painted: '/textures/gallery/youngmultiprzod_painted.webp',
+        url: 'https://github.com/subhadip758/Phishing_Email_Detector',
+        description: 'Machine learning-based phishing email detection system built with Python.',
+        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp']
+    },
 ];
 
 const PROJECT_COUNT = 10; // Keep the count for the infinite scroll feel
