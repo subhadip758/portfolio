@@ -428,13 +428,13 @@ const ContactRoom = ({ showRoom, onReady, isExiting, isWarmup }) => {
                 paintOnBeforeCompile={onBeforeCompile}
                 paintUniforms={uniformsData}
             />
-            {/* EMAIL (Composes mail to subhadippalx@gmail.com) */}
+            {/* EMAIL (Composes mail to subhadippalx@gmail.com in Gmail) */}
             <SocialBarrel
                 position={isMobile ? [1.5, -0.3, -7] : [0, -0.5, -7.5]}
                 rotation={[0, 0, 0]}
                 texturePath="/textures/contact/beczka.webp"
                 label="MAIL ME"
-                onClick={() => window.location.href = 'mailto:subhadippalx@gmail.com'}
+                onClick={() => window.open('https://mail.google.com/mail/?view=cm&fs=1&to=subhadippalx@gmail.com', '_blank', 'noopener,noreferrer')}
                 paintOnBeforeCompile={onBeforeCompile}
                 paintUniforms={uniformsData}
             />
