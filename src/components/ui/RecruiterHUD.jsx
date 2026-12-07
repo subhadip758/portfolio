@@ -45,6 +45,9 @@ const ROOMS = [
 
 export default function RecruiterHUD() {
   const [isOpen, setIsOpen] = useState(false);
+  const [cmdOpen, setCmdOpen] = useState(false);
+  const [cmdQuery, setCmdQuery] = useState('');
+  const [selectedRole, setSelectedRole] = useState('ai');
   const [activeTab, setActiveTab] = useState('overview');
   const [copied, setCopied] = useState(false);
   const [tourActive, setTourActive] = useState(false);
@@ -60,9 +63,18 @@ export default function RecruiterHUD() {
     chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, activeTab]);
 
-  // Keyboard shortcuts: 1-4 to teleport when in room
+  // Keyboard shortcuts: 1-4 to teleport when in room, Ctrl+K / Cmd+K for Command Palette
   useEffect(() => {
     const onKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCmdOpen((v) => !v);
+        return;
+      }
+      if (e.key === 'Escape') {
+        setCmdOpen(false);
+        return;
+      }
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       if (e.key === '1' && isInRoom) teleportTo('about');
       if (e.key === '2' && isInRoom) teleportTo('gallery');
@@ -189,6 +201,104 @@ export default function RecruiterHUD() {
           >
             {tourActive ? '⏸ Stop Tour' : '▶ Auto Tour'}
           </button>
+          <button
+            onClick={() => setCmdOpen(true)}
+            title="Open Command Palette (Ctrl+K)"
+            style={{
+              padding: '6px 10px',
+              borderRadius: '999px',
+              border: '1px solid rgba(255,255,255,0.2)',
+              background: 'rgba(255,255,255,0.08)',
+              color: '#e2e8f0',
+              fontSize: '11px',
+              fontWeight: 600,
+              cursor: 'pointer',
+            }}
+          >
+            ⌘K
+          </button>
+        </div>
+      )}
+
+      {/* Spotlight Command Palette (Ctrl+K) */}
+      {cmdOpen && (
+        <div
+          onClick={() => setCmdOpen(false)}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 10000,
+            background: 'rgba(2, 6, 23, 0.72)',
+            backdropFilter: 'blur(8px)',
+            display: 'flex',
+            alignItems: 'flex-start',
+            justifyContent: 'center',
+            paddingTop: '12vh',
+            fontFamily: 'Inter, system-ui, -apple-system, sans-serif',
+          }}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              width: 'min(480px, calc(100vw - 32px))',
+              borderRadius: '16px',
+              background: 'rgba(15, 23, 42, 0.98)',
+              border: '1px solid rgba(56, 189, 248, 0.35)',
+              boxShadow: '0 25px 60px rgba(0,0,0,0.65)',
+              overflow: 'hidden',
+              color: '#f8fafc',
+            }}
+          >
+            <input
+              autoFocus
+              type="text"
+              value={cmdQuery}
+              onChange={(e) => setCmdQuery(e.target.value)}
+              placeholder="Type a command, room, or project (e.g. Jaldrishti, Contact, Gmail)..."
+              style={{
+                width: '100%',
+                padding: '14px 16px',
+                background: 'transparent',
+                border: 'none',
+                borderBottom: '1px solid rgba(255,255,255,0.1)',
+                color: '#fff',
+                fontSize: '13.5px',
+                outline: 'none',
+              }}
+            />
+            <div style={{ maxHeight: '300px', overflowY: 'auto', padding: '8px' }}>
+              {[
+                ...ROOMS.map((r) => ({ label: `Teleport to ${r.label} Room`, sub: r.desc, action: () => { teleportTo(r.id); setCmdOpen(false); } })),
+                ...FEATURED_LINKS.map((p) => ({ label: `Open ${p.name}`, sub: p.desc, action: () => { window.open(p.url, '_blank'); setCmdOpen(false); } })),
+                { label: 'Compose Gmail to Subhadip', sub: 'subhadippalx@gmail.com', action: () => { window.open('https://mail.google.com/mail/?view=cm&fs=1&to=subhadippalx@gmail.com', '_blank'); setCmdOpen(false); } },
+              ]
+                .filter((item) => item.label.toLowerCase().includes(cmdQuery.toLowerCase()) || item.sub.toLowerCase().includes(cmdQuery.toLowerCase()))
+                .map((item, idx) => (
+                  <button
+                    key={idx}
+                    onClick={item.action}
+                    style={{
+                      width: '100%',
+                      textAlign: 'left',
+                      padding: '10px 12px',
+                      borderRadius: '10px',
+                      border: 'none',
+                      background: 'transparent',
+                      color: '#f8fafc',
+                      cursor: 'pointer',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '2px',
+                    }}
+                    onMouseEnter={(e) => (e.currentTarget.style.background = 'rgba(56, 189, 248, 0.14)')}
+                    onMouseLeave={(e) => (e.currentTarget.style.background = 'transparent')}
+                  >
+                    <span style={{ fontSize: '13px', fontWeight: 600 }}>{item.label}</span>
+                    <span style={{ fontSize: '11px', color: '#94a3b8' }}>{item.sub}</span>
+                  </button>
+                ))}
+            </div>
+          </div>
         </div>
       )}
 
